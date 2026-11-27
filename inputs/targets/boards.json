@@ -1,0 +1,66 @@
+{
+  "instruction_bytes": {
+    "nop": 1,
+    "mark": 2,
+    "jmpShort": 2,
+    "jmpLong": 4,
+    "ret": 1,
+    "loadConst": 3
+  },
+  "boards": {
+    "wide": {
+      "code": [
+        0,
+        120
+      ],
+      "window": [
+        128,
+        163
+      ],
+      "data": [
+        192,
+        240
+      ],
+      "short": [
+        -8,
+        7
+      ],
+      "alignment": 4
+    },
+    "narrow": {
+      "code": [
+        0,
+        44
+      ],
+      "window": [
+        48,
+        65
+      ],
+      "data": [
+        68,
+        96
+      ],
+      "short": [
+        -4,
+        3
+      ],
+      "alignment": 4
+    }
+  },
+  "overlay": {
+    "page": [
+      "capture",
+      "calibrate"
+    ]
+  },
+  "pins": {
+    "wide": {
+      "irq": 12,
+      "data_table": 192
+    },
+    "narrow": {
+      "irq": 12,
+      "data_table": 68
+    }
+  }
+}

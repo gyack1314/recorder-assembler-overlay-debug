@@ -1,0 +1,52 @@
+{
+  "base": {
+    "board": "wide",
+    "sources": [
+      "src/boot.s",
+      "src/page.s"
+    ]
+  },
+  "changed": {
+    "board": "wide",
+    "sources": [
+      "src/boot.s",
+      "src/page-revised.s"
+    ]
+  },
+  "rejected": {
+    "board": "narrow",
+    "sources": [
+      "src/boot.s",
+      "src/page-revised.s"
+    ]
+  },
+  "session": [
+    [
+      "mount",
+      "capture"
+    ],
+    [
+      "break",
+      "src/page.s",
+      8
+    ],
+    [
+      "step"
+    ],
+    [
+      "interrupt",
+      "irq"
+    ],
+    [
+      "mount",
+      "calibrate"
+    ],
+    [
+      "resume"
+    ],
+    [
+      "inspect",
+      "PC"
+    ]
+  ]
+}

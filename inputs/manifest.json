@@ -1,0 +1,9 @@
+{
+  "files": {
+    "experiments/debug.json": "85bbd54d44c5e3ff9ed1213c94498346171ea1f93731b99d2fabd6e5c1a93f75",
+    "src/boot.s": "997362a47fae562ebd7f81fe3af7173db1e3e37f405b2694473cd109b0e63db5",
+    "src/page-revised.s": "8d355fbf7d6f56806007db0da59cdd459f69e8722f6855ba83219893098b5d7e",
+    "src/page.s": "e7154fda5e0784fba8f8b1d64198b283875f0a3978eaf9531262872352504d91",
+    "targets/boards.json": "daaed3aeccd38230c841b7a9ef9d69bccedc0bb80062970446c4897cc3a73663"
+  }
+}
