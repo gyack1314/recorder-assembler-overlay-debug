@@ -1,6 +1,6 @@
 {
   "files": {
-    "experiments/debug.json": "85bbd54d44c5e3ff9ed1213c94498346171ea1f93731b99d2fabd6e5c1a93f75",
+    "experiments/debug.json": "5303d0906db45394bb4c7dbd5b47f25d9c4a0f77d8871f7899f874055ab67cd3",
     "src/boot.s": "997362a47fae562ebd7f81fe3af7173db1e3e37f405b2694473cd109b0e63db5",
     "src/page-revised.s": "8d355fbf7d6f56806007db0da59cdd459f69e8722f6855ba83219893098b5d7e",
     "src/page.s": "e7154fda5e0784fba8f8b1d64198b283875f0a3978eaf9531262872352504d91",

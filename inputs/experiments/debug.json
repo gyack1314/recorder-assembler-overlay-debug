@@ -28,7 +28,10 @@
     [
       "break",
       "src/page.s",
-      8
+      9
+    ],
+    [
+      "resume"
     ],
     [
       "step"
